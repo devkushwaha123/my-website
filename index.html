@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        button{
+            width: 200px;
+            height: 50px;
+            margin-left: 40%;
+            margin-top: 20%;
+            background-color: gray;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 3vh;
+            position: relative;
+            overflow: hidden;
+        }
+        button:active{
+          box-shadow:0px 4px 8px rgb(157, 151, 151);
+        }
+        .box{
+            /* border: solid; */
+            border: none;
+            width: 100px;
+            height: 100px;
+            /* background-color: red; */
+        }
+     div{
+        border: solid;
+        width: 100wh;
+        /* position: relative; */
+        height: 100vh;
+     }
+    </style>
+</head>
+<body>
+    
+        <div>
+            
+            <button>change</button>
+        </div>
+
+    <script>
+        const array=['vishnu','dev','rizwan','aman','abhishek','lala','piyush','aayush','nikhil','harshit','ashish','gunananjha']
+        const btn=document.querySelector('button')
+        const by=document.querySelector('body')
+        const hel=document.querySelector('div')
+        btn.addEventListener('click',()=>{
+
+            const rand=Math.floor(Math.random()*100)
+            const rande=Math.floor(Math.random()*100)
+
+            const ab=Math.floor(Math.random()*240)
+            const bc=Math.floor(Math.random()*300)
+            const cd=Math.floor(Math.random()*130)
+            const rotate=Math.floor(Math.random()*100)
+            console.log(rand)
+            // hel.innerText=array[rand]
+            // console.log(array[rand])
+
+           const di= document.createElement('div')
+           di.classList.add('box')
+           di.style.position='absolute'
+           di.style.right=rande+'%'
+           di.style.bottom=rand+'%'
+           di.style.background=`rgb(${ab},${bc},${cd})`
+           di.style.transform=`rotate(${rotate}deg)`
+        //    di.style.bottom=rand+'%'
+        //    di.style.right=rand+'%'
+
+           hel.appendChild(di)
+           
+
+
+
+        })
+
+    </script>
+</body>
+</html>
